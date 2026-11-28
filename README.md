@@ -19,7 +19,7 @@ Accomplished Data Scientist with an M.S. in Bioinformatics & Computational Biolo
 
 On the genomics side, **[ngs-variant-calling](https://github.com/LiamTrinhNguyen/ngs-variant-calling)** takes bacterial and viral sequencing reads from raw FASTQ (or an SRA accession) to an interactive results dashboard. It runs as an interactive script, a **Snakemake** workflow or a **Nextflow** pipeline, all with the same settings and the same results. It checks samples for contamination and mixed infections before alignment, flags weak calls instead of deleting them, and tests the calls with R statistics.
 
-Also ships interactive products. **Ludo delux** is a finished cross-platform game, built in TypeScript and React and prepared for the Apple App Store: a 3–10 player ladybug race with exact-distance rules, Wild items, and phone-to-phone play. Play it at [ludo-delux.vercel.app](https://ludo-delux.vercel.app). It runs on Vercel and stores temporary room data in Neon Postgres. The source stays private.
+Also ships interactive products. **Ladybug Ludo** is a finished cross-platform game, built in TypeScript and React and prepared for the Apple App Store: a 3–10 player ladybug race with exact-distance rules, Wild items, and phone-to-phone play. Play it at [ludo-delux.vercel.app](https://ludo-delux.vercel.app). It runs on Vercel and stores temporary room data in Neon Postgres. The source stays private.
 
 ---
 
@@ -44,7 +44,7 @@ Also ships interactive products. **Ludo delux** is a finished cross-platform gam
 | Dual FFT-ACF Periodicity Analysis | Persistent cycle detection in environmental data | NADP 2026 |
 | Automated NGS Variant Calling (bacteria & viruses) | SRA/FASTQ -> fastp -> contamination screen -> BWA-MEM -> BCFtools (haploid) -> SnpEff -> QUAL/DP/AF filter -> R statistics -> HTML dashboard. Runs as a script, Snakemake or Nextflow | [ngs-variant-calling](https://github.com/LiamTrinhNguyen/ngs-variant-calling) |
 | NCBI Proteomics Fetcher & Analysis | Automated proteomics workflow with in-silico digestion | [ncbi-proteomics-fetcher](https://github.com/LiamTrinhNguyen/ncbi-proteomics-fetcher) |
-| Ludo delux | Cross-platform ladybug race for 3–10 players. Live on Vercel. Temporary room data on the Neon Console. Source is private. Apple App Store submission. | [Play](https://ludo-delux.vercel.app) |
+| Ladybug Ludo| Cross-platform ladybug race for 3–10 players. Live on Vercel. Temporary room data on the Neon Console. Source is private. Apple App Store submission. | [Play](https://ludo-delux.vercel.app) |
 
 ---
 
@@ -54,7 +54,7 @@ Also ships interactive products. **Ludo delux** is a finished cross-platform gam
 |-----------|-------------|------------|------------|
 | **GIS_TDEP** | Collects site IDs from CASTNET / NTN networks and provides interactive GIS mapping, statistical analysis, and FFT/ACF trend detection of wet & dry deposition data | [GIS_TDEP](https://liamtrinhnguyen.github.io/GIS_TDEP/) | [Ideas/Suggest](https://github.com/LiamTrinhNguyen/GIS_TDEP/issues) |
 | **NGS Variant Calling** | Results dashboard from a sample run: QC, reference screen, coverage, filters, variant table and R statistics | [RUN](https://liamtrinhnguyen.github.io/ngs-variant-calling/) | [Ideas/Suggest](https://github.com/LiamTrinhNguyen/ngs-variant-calling/issues) |
-| **Ludo delux** | Ladybug race. Boards for 3–10 players, 20-second turns, exact-distance kicks, Wild rocket / black hole / golden die / suffer. Postgres managed in the Neon Console. Built for iPhone and the App Store. | [Play](https://ludo-delux.vercel.app) | [Ideas/Suggest](https://github.com/LiamTrinhNguyen/LiamTrinhNguyen/issues) |
+| **Ladybug Ludo** | Ladybug race. Boards for 3–10 players, 20-second turns, exact-distance kicks, Wild rocket / black hole / golden die / suffer. Postgres managed in the Neon Console. Built for iPhone and the App Store. | [Play](https://ludo-delux.vercel.app) | [Ideas/Suggest](https://github.com/LiamTrinhNguyen/LiamTrinhNguyen/issues) |
 
 ---
 
